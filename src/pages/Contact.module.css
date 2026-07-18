@@ -1,0 +1,98 @@
+.hero{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:90px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.hero h1{
+    font-size:3rem;
+}
+
+.hero p{
+    margin-top:20px;
+    color:#dbeafe;
+}
+
+.contact{
+    padding:80px 20px;
+    background:#f8fafc;
+}
+
+.contact .container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.info,
+.formCard{
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.details{
+    margin-top:35px;
+}
+
+.details div{
+    margin-bottom:25px;
+}
+
+.details h4{
+    color:#2563eb;
+    margin-bottom:8px;
+}
+
+.formCard form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    font-size:16px;
+}
+
+textarea{
+    resize:vertical;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+@media(max-width:900px){
+
+.contact .container{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:2.3rem;
+}
+
+}

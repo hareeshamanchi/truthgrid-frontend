@@ -1,0 +1,46 @@
+:root{
+
+    /* Brand */
+
+    --primary:#2563EB;
+    --primary-hover:#1D4ED8;
+
+    /* Background */
+
+    --background:#F8FAFC;
+    --surface:#FFFFFF;
+
+    /* Text */
+
+    --text:#111827;
+    --text-secondary:#6B7280;
+
+    /* Border */
+
+    --border:#E5E7EB;
+
+    /* Status */
+
+    --success:#22C55E;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+
+    /* Radius */
+
+    --radius-sm:8px;
+    --radius-md:12px;
+    --radius-lg:18px;
+
+    /* Shadow */
+
+    --shadow-sm:0 2px 8px rgba(0,0,0,.05);
+
+    --shadow-md:0 5px 15px rgba(0,0,0,.08);
+
+    --shadow-lg:0 12px 30px rgba(0,0,0,.10);
+
+    /* Transition */
+
+    --transition:0.3s ease;
+
+}

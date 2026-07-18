@@ -1,0 +1,245 @@
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 999;
+
+    height: 75px;
+
+    margin-left: 270px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid var(--border);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 30px;
+}
+
+/* ==========================================
+   LEFT SECTION
+========================================== */
+
+.leftSection{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.menuButton{
+    display:none !important;
+}
+
+.pageTitle{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    color:var(--text);
+
+}
+
+/* ==========================================
+   SEARCH
+========================================== */
+
+.searchBox{
+
+    width:420px;
+    height:48px;
+
+    display:flex;
+    align-items:center;
+
+    background:#F8FAFC;
+
+    border:1px solid var(--border);
+
+    border-radius:12px;
+
+    padding:0 16px;
+
+    transition:.3s;
+
+}
+
+.searchBox:hover{
+
+    border-color:var(--primary);
+
+}
+
+.searchBox:focus-within{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.12);
+
+}
+
+.searchIcon{
+
+    color:#94A3B8;
+
+    margin-right:10px;
+
+}
+
+.searchInput{
+
+    width:100%;
+
+    font-size:15px;
+
+}
+
+/* ==========================================
+   RIGHT SECTION
+========================================== */
+
+.rightSection{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+/* ==========================================
+   NOTIFICATION
+========================================== */
+
+.notificationButton{
+
+    width:48px !important;
+
+    height:48px !important;
+
+    background:#F8FAFC !important;
+
+    border:1px solid var(--border) !important;
+
+    transition:.3s !important;
+
+}
+
+.notificationButton:hover{
+
+    background:rgba(37,99,235,.08) !important;
+
+    color:var(--primary);
+
+}
+
+/* ==========================================
+   PROFILE
+========================================== */
+
+.profileSection{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+.avatar{
+
+    width:46px !important;
+
+    height:46px !important;
+
+    background:var(--primary) !important;
+
+    font-size:18px !important;
+
+    font-weight:600 !important;
+
+}
+
+.userInfo{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.userName{
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:var(--text);
+
+}
+
+.userRole{
+
+    font-size:13px;
+
+    color:var(--text-secondary);
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.navbar{
+
+margin-left:230px;
+
+padding:0 20px;
+
+}
+
+.searchBox{
+
+width:280px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+margin-left:0;
+
+}
+
+.menuButton{
+
+display:flex !important;
+
+}
+
+.searchBox{
+
+display:none;
+
+}
+
+.userInfo{
+
+display:none;
+
+}
+
+}

@@ -1,0 +1,27 @@
+@import "./AddNews.module.css";
+
+.loaderPage{
+
+    margin-left:270px;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:var(--background);
+
+}
+
+@media(max-width:768px){
+
+.loaderPage{
+
+margin-left:0;
+
+}
+
+}

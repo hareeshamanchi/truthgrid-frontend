@@ -1,0 +1,54 @@
+.hero{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.hero h1{
+    font-size:3rem;
+}
+
+.hero p{
+    margin-top:20px;
+    color:#dbeafe;
+}
+
+.about{
+    padding:80px 20px;
+    background:#f8fafc;
+}
+
+.about .container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.card h2{
+    margin-bottom:20px;
+    color:#2563eb;
+}
+
+.card p,
+.card li{
+    line-height:1.8;
+    color:#475569;
+}
+
+.card ul,
+.card ol{
+    padding-left:20px;
+}

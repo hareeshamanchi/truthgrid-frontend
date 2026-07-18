@@ -1,0 +1,93 @@
+.usersPage {
+    margin-left: 270px;
+    padding: 30px;
+    min-height: calc(100vh - 75px);
+    background: var(--background);
+}
+
+.header {
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 34px;
+    color: var(--text);
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: var(--text-secondary);
+}
+
+.tableContainer {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.userTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.userTable thead {
+    background: #f8fafc;
+}
+
+.userTable th {
+    padding: 18px;
+    text-align: left;
+    color: var(--text);
+    font-weight: 600;
+}
+
+.userTable td {
+    padding: 18px;
+    border-top: 1px solid #f1f5f9;
+    color: var(--text-secondary);
+}
+
+.userTable tbody tr:hover {
+    background: #f8fafc;
+}
+
+.active {
+    color: #16a34a;
+    font-weight: 600;
+}
+
+.noData {
+    text-align: center;
+    padding: 30px;
+}
+
+.loader {
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 992px) {
+    .usersPage {
+        margin-left: 230px;
+    }
+}
+
+@media (max-width: 768px) {
+    .usersPage {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .tableContainer {
+        overflow-x: auto;
+    }
+
+    .userTable {
+        min-width: 700px;
+    }
+}

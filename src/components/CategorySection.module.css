@@ -1,0 +1,92 @@
+.section {
+    background: #f8fafc;
+    padding: 90px 0;
+}
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.heading span {
+    color: #2563eb;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.heading h2 {
+    margin-top: 12px;
+    font-size: 2.6rem;
+    color: #0f172a;
+}
+
+.heading p {
+    margin: 20px auto 0;
+    color: #64748b;
+    max-width: 700px;
+    line-height: 1.8;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 35px 25px;
+    text-align: center;
+    transition: .35s;
+    box-shadow: 0 10px 25px rgba(0,0,0,.06);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.12);
+}
+
+.icon {
+    width: 80px;
+    height: 80px;
+    margin: auto;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.card h3 {
+    margin: 25px 0 12px;
+    color: #0f172a;
+}
+
+.card p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.card button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.card button:hover {
+    background: #1d4ed8;
+}

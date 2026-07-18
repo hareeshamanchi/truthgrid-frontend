@@ -1,0 +1,345 @@
+/* ===============================
+   LOGIN PAGE
+================================== */
+
+.loginPage {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 45% 55%;
+    background: var(--background);
+}
+
+/* ===============================
+   LEFT PANEL
+================================== */
+
+.leftPanel {
+    background: #2563EB;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px;
+}
+
+.brandBox {
+    max-width: 460px;
+}
+
+.logoCircle {
+    width: 90px;
+    height: 90px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.15);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 35px;
+
+    transition: .35s;
+}
+
+.logoCircle:hover {
+    transform: scale(1.08);
+}
+
+.logoIcon {
+    font-size: 46px !important;
+    color: white;
+}
+
+.brandTitle {
+    font-size: 42px !important;
+    font-weight: 700 !important;
+    margin-bottom: 12px !important;
+}
+
+.brandSubtitle {
+    font-size: 18px !important;
+    line-height: 1.8;
+    opacity: .92;
+    margin-bottom: 40px !important;
+}
+
+.featureList {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* ===============================
+   RIGHT PANEL
+================================== */
+
+.rightPanel {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 60px;
+
+    background: var(--background);
+
+}
+
+/* ===============================
+   LOGIN CARD
+================================== */
+
+.loginCard {
+
+    width: 100%;
+
+    max-width: 480px;
+
+    background: white !important;
+
+    border-radius: 18px !important;
+
+    padding: 50px !important;
+
+    border: 1px solid var(--border);
+
+    box-shadow: var(--shadow-lg);
+
+    animation: fadeUp .7s ease;
+
+}
+
+/* ===============================
+   HEADINGS
+================================== */
+
+.welcome {
+
+    font-size: 34px !important;
+
+    font-weight: 700 !important;
+
+    color: var(--text);
+
+}
+
+.subtitle {
+
+    margin-top: 10px !important;
+
+    margin-bottom: 35px !important;
+
+    color: var(--text-secondary);
+
+}
+
+/* ===============================
+   FORM
+================================== */
+
+.form {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+/* ===============================
+   MATERIAL UI INPUTS
+================================== */
+
+.form :global(.MuiOutlinedInput-root){
+
+    border-radius: 12px;
+
+    background: white;
+
+    transition: .25s;
+
+}
+
+.form :global(.MuiOutlinedInput-root:hover){
+
+    box-shadow: 0 4px 12px rgba(37,99,235,.10);
+
+}
+
+.form :global(.MuiOutlinedInput-root.Mui-focused){
+
+    box-shadow: 0 0 0 4px rgba(37,99,235,.12);
+
+}
+
+/* ===============================
+   BUTTON
+================================== */
+
+.loginButton{
+
+    margin-top:30px !important;
+
+    height:54px;
+
+    border-radius:12px !important;
+
+    font-size:16px !important;
+
+    font-weight:600 !important;
+
+    text-transform:none !important;
+
+    background:#2563EB !important;
+
+    transition:.30s;
+
+}
+
+.loginButton:hover{
+
+    background:#1D4ED8 !important;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===============================
+   REGISTER
+================================== */
+
+.registerText{
+
+    margin-top:28px !important;
+
+    text-align:center;
+
+    color:var(--text-secondary);
+
+}
+
+.registerLink{
+
+    margin-left:8px;
+
+    color:#2563EB;
+
+    font-weight:600;
+
+}
+
+.registerLink:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ===============================
+   ANIMATION
+================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===============================
+   TABLET
+================================== */
+
+@media(max-width:992px){
+
+.loginPage{
+
+grid-template-columns:40% 60%;
+
+}
+
+.leftPanel{
+
+padding:40px;
+
+}
+
+.brandTitle{
+
+font-size:34px !important;
+
+}
+
+.brandSubtitle{
+
+font-size:16px !important;
+
+}
+
+.loginCard{
+
+padding:40px !important;
+
+}
+
+}
+
+/* ===============================
+   MOBILE
+================================== */
+
+@media(max-width:768px){
+
+.loginPage{
+
+grid-template-columns:1fr;
+
+}
+
+.leftPanel{
+
+display:none;
+
+}
+
+.rightPanel{
+
+padding:20px;
+
+}
+
+.loginCard{
+
+padding:30px !important;
+
+max-width:100%;
+
+}
+
+.welcome{
+
+font-size:30px !important;
+
+}
+
+}

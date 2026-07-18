@@ -1,0 +1,333 @@
+/* ==========================================
+   DASHBOARD
+========================================== */
+
+.dashboard {
+
+    margin-left: 270px;
+
+    padding: 30px;
+
+    background: var(--background);
+
+    min-height: calc(100vh - 75px);
+
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.header {
+
+    margin-bottom: 30px;
+
+}
+
+.header h1 {
+
+    font-size: 34px;
+
+    font-weight: 700;
+
+    color: var(--text);
+
+    margin-bottom: 8px;
+
+}
+
+.header p {
+
+    color: var(--text-secondary);
+
+    font-size: 16px;
+
+}
+
+/* ==========================================
+   CARDS
+========================================== */
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 24px;
+
+    margin-bottom: 35px;
+
+}
+
+/* ==========================================
+   RECENT NEWS
+========================================== */
+
+.recentNews {
+
+    background: white;
+
+    border-radius: 16px;
+
+    border: 1px solid var(--border);
+
+    padding: 25px;
+
+    box-shadow: var(--shadow-sm);
+
+}
+
+.recentNews h2 {
+
+    margin-bottom: 20px;
+
+    font-size: 24px;
+
+}
+
+.emptyCard {
+
+    height: 250px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: var(--text-secondary);
+
+    border: 2px dashed var(--border);
+
+    border-radius: 12px;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1200px){
+
+.cards{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:992px){
+
+.dashboard{
+
+margin-left:230px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.dashboard{
+
+margin-left:0;
+
+padding:20px;
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* ==========================================
+   TABLE HEADER
+========================================== */
+
+.tableHeader{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.viewAllButton{
+
+    background:var(--primary);
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:10px 18px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.viewAllButton:hover{
+
+    background:var(--primary-hover);
+
+}
+
+/* ==========================================
+   NEWS TABLE
+========================================== */
+
+.newsTable{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.newsTable th{
+
+    background:#F8FAFC;
+
+    padding:16px;
+
+    text-align:left;
+
+    color:var(--text);
+
+    font-size:15px;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+.newsTable td{
+
+    padding:18px 16px;
+
+    border-bottom:1px solid #f1f5f9;
+
+}
+
+.newsTable tbody tr{
+
+    transition:.25s;
+
+}
+
+.newsTable tbody tr:hover{
+
+    background:#f8fafc;
+
+}
+
+/* ==========================================
+   STATUS BADGES
+========================================== */
+
+.status{
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.verified{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+.pending{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+}
+
+.fake{
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+}
+
+/* ==========================================
+   ACTION BUTTON
+========================================== */
+
+.actionButton{
+
+    background:var(--primary);
+
+    color:white;
+
+    border:none;
+
+    padding:8px 16px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.actionButton:hover{
+
+    background:var(--primary-hover);
+
+}
+
+@media(max-width:768px){
+
+.newsTable{
+
+display:block;
+
+overflow-x:auto;
+
+white-space:nowrap;
+
+}
+
+}
+.viewButton{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:8px 16px;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.viewButton:hover{
+    background:#1d4ed8;
+}

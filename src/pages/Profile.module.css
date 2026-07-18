@@ -1,0 +1,99 @@
+.profilePage {
+    margin-left: 270px;
+    padding: 30px;
+    min-height: calc(100vh - 75px);
+    background: var(--background);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.profileCard {
+    width: 100%;
+    max-width: 700px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: var(--shadow-sm);
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    margin-bottom: 20px;
+
+    border-radius: 50%;
+
+    background: var(--primary);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.profileCard h2 {
+    text-align: center;
+    color: var(--text);
+}
+
+.profileCard p {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 35px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 12px;
+}
+
+.item span {
+    color: var(--text-secondary);
+}
+
+.item strong {
+    color: var(--text);
+}
+
+.active {
+    color: #16a34a;
+}
+
+@media (max-width: 768px) {
+
+    .profilePage {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .profileCard {
+        padding: 25px;
+    }
+
+    .item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+}

@@ -1,0 +1,244 @@
+/* ===============================
+   REGISTER PAGE
+================================== */
+
+.registerPage {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 45% 55%;
+    background: var(--background);
+}
+
+/* ===============================
+   LEFT PANEL
+================================== */
+
+.leftPanel {
+    background: #2563EB;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+
+.brandBox {
+    max-width: 450px;
+}
+
+.logoCircle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 35px;
+    transition: .3s;
+}
+
+.logoCircle:hover {
+    transform: scale(1.08);
+}
+
+.logoIcon {
+    font-size: 46px !important;
+    color: white;
+}
+
+.brandTitle {
+    font-size: 42px !important;
+    font-weight: 700 !important;
+    margin-bottom: 15px !important;
+}
+
+.brandSubtitle {
+    font-size: 18px !important;
+    line-height: 1.8;
+    opacity: .9;
+}
+
+/* ===============================
+   RIGHT PANEL
+================================== */
+
+.rightPanel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+
+/* ===============================
+   CARD
+================================== */
+
+.registerCard {
+    width: 100%;
+    max-width: 500px;
+    background: white !important;
+    border-radius: 18px !important;
+    padding: 50px !important;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-lg);
+    animation: fadeUp .7s ease;
+}
+
+/* ===============================
+   TITLES
+================================== */
+
+.title {
+    font-size: 34px !important;
+    font-weight: 700 !important;
+    color: var(--text);
+}
+
+.subtitle {
+    margin-top: 10px !important;
+    margin-bottom: 35px !important;
+    color: var(--text-secondary);
+}
+
+/* ===============================
+   FORM
+================================== */
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===============================
+   MATERIAL UI INPUTS
+================================== */
+
+.form :global(.MuiOutlinedInput-root) {
+    border-radius: 12px;
+    background: white;
+    transition: .25s;
+}
+
+.form :global(.MuiOutlinedInput-root:hover) {
+    box-shadow: 0 4px 12px rgba(37,99,235,.10);
+}
+
+.form :global(.MuiOutlinedInput-root.Mui-focused) {
+    box-shadow: 0 0 0 4px rgba(37,99,235,.12);
+}
+
+/* ===============================
+   BUTTON
+================================== */
+
+.registerButton {
+    margin-top: 30px !important;
+    height: 54px;
+    border-radius: 12px !important;
+    text-transform: none !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    background: #2563EB !important;
+    transition: .3s;
+}
+
+.registerButton:hover {
+    background: #1D4ED8 !important;
+    transform: translateY(-2px);
+}
+
+/* ===============================
+   LOGIN LINK
+================================== */
+
+.loginText {
+    margin-top: 28px !important;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+.loginLink {
+    margin-left: 8px;
+    color: #2563EB;
+    font-weight: 600;
+}
+
+.loginLink:hover {
+    text-decoration: underline;
+}
+
+/* ===============================
+   ANIMATION
+================================== */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* ===============================
+   TABLET
+================================== */
+
+@media (max-width:992px) {
+
+    .registerPage {
+        grid-template-columns: 40% 60%;
+    }
+
+    .leftPanel {
+        padding: 40px;
+    }
+
+    .brandTitle {
+        font-size: 34px !important;
+    }
+
+    .brandSubtitle {
+        font-size: 16px !important;
+    }
+
+    .registerCard {
+        padding: 40px !important;
+    }
+
+}
+
+/* ===============================
+   MOBILE
+================================== */
+
+@media (max-width:768px) {
+
+    .registerPage {
+        grid-template-columns: 1fr;
+    }
+
+    .leftPanel {
+        display: none;
+    }
+
+    .rightPanel {
+        padding: 20px;
+    }
+
+    .registerCard {
+        max-width: 100%;
+        padding: 30px !important;
+    }
+
+    .title {
+        font-size: 30px !important;
+    }
+
+}
