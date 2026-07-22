@@ -39,9 +39,6 @@ export default function News() {
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");
 
-  // ===========================
-  // Load News
-  // ===========================
   const loadNews = async () => {
     try {
       setLoading(true);
@@ -60,9 +57,6 @@ export default function News() {
     loadNews();
   }, []);
 
-  // ===========================
-  // Search
-  // ===========================
   const handleSearch = async (keyword) => {
     setSearch(keyword);
 
@@ -84,9 +78,6 @@ export default function News() {
     }
   };
 
-  // ===========================
-  // Delete
-  // ===========================
   const handleDelete = async (id) => {
     if (role !== "ADMIN") {
       alert("Only Admin can delete news.");
@@ -97,10 +88,35 @@ export default function News() {
 
     try {
       await deleteNews(id);
-
       loadNews();
     } catch (error) {
       console.error(error);
+    }
+  };
+
+  const verdictStyle = (verdict) => {
+    switch (verdict) {
+      case "REAL":
+        return { background: "#16a34a", color: "#fff" };
+      case "FAKE":
+        return { background: "#dc2626", color: "#fff" };
+      case "MISLEADING":
+        return { background: "#f59e0b", color: "#fff" };
+      default:
+        return { background: "#64748b", color: "#fff" };
+    }
+  };
+
+  const riskColor = (risk) => {
+    switch (risk) {
+      case "LOW":
+        return "green";
+      case "MEDIUM":
+        return "orange";
+      case "HIGH":
+        return "red";
+      default:
+        return "#555";
     }
   };
 
@@ -110,12 +126,10 @@ export default function News() {
       <Navbar />
 
       <main className={styles.newsPage}>
-        {/* Header */}
-
         <div className={styles.header}>
           <div>
             <h1>News Management</h1>
-            <p>Manage all published and pending news.</p>
+            <p>Manage all published and AI verified news.</p>
           </div>
 
           {(role === "USER" ||
@@ -130,8 +144,6 @@ export default function News() {
             </button>
           )}
         </div>
-
-        {/* Search */}
 
         <div className={styles.searchSection}>
           <TextField
@@ -149,8 +161,6 @@ export default function News() {
           />
         </div>
 
-        {/* Table */}
-
         <div className={styles.tableContainer}>
           {loading ? (
             <div className={styles.loader}>
@@ -163,7 +173,9 @@ export default function News() {
                   <th>Title</th>
                   <th>Category</th>
                   <th>Region</th>
-                  <th>Status</th>
+                  <th>AI Verdict</th>
+                  <th>Confidence</th>
+                  <th>Risk Level</th>
                   <th>Verified</th>
                   <th>Actions</th>
                 </tr>
@@ -180,17 +192,38 @@ export default function News() {
                       <td>{news.region}</td>
 
                       <td>
-                        <span className={styles.status}>
-                          {news.status}
+                        <span
+                          style={{
+                            ...verdictStyle(news.aiVerdict),
+                            padding: "6px 12px",
+                            borderRadius: "8px",
+                            fontWeight: "bold",
+                            display: "inline-block",
+                          }}
+                        >
+                          {news.aiVerdict || "UNKNOWN"}
                         </span>
                       </td>
 
-                      <td>{news.verified ? "✔" : "✖"}</td>
+                      <td>
+                        <strong>{news.aiConfidence ?? 0}%</strong>
+                      </td>
+
+                      <td>
+                        <span
+                          style={{
+                            color: riskColor(news.aiRiskLevel),
+                            fontWeight: "bold",
+                          }}
+                        >
+                          {news.aiRiskLevel || "UNKNOWN"}
+                        </span>
+                      </td>
+
+                      <td>{news.verified ? "✔️" : "❌"}</td>
 
                       <td>
                         <div className={styles.actions}>
-                          {/* View - Everyone */}
-
                           <IconButton
                             onClick={() =>
                               navigate(`/news/${news.id || news._id}`)
@@ -198,8 +231,6 @@ export default function News() {
                           >
                             <Visibility />
                           </IconButton>
-
-                          {/* Edit - Admin & Fact Checker */}
 
                           {(role === "ADMIN" ||
                             role === "FACT_CHECKER") && (
@@ -213,8 +244,6 @@ export default function News() {
                               <Edit />
                             </IconButton>
                           )}
-
-                          {/* Delete - Admin Only */}
 
                           {role === "ADMIN" && (
                             <IconButton
@@ -232,7 +261,7 @@ export default function News() {
                 ) : (
                   <tr>
                     <td
-                      colSpan="6"
+                      colSpan="8"
                       style={{
                         textAlign: "center",
                         padding: "30px",

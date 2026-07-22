@@ -8,6 +8,8 @@ import {
   FlaskConical,
   Globe2,
 } from "lucide-react";
+
+import { useNavigate } from "react-router-dom";
 import styles from "./CategorySection.module.css";
 
 const categories = [
@@ -62,6 +64,9 @@ const categories = [
 ];
 
 const CategorySection = () => {
+
+  const navigate = useNavigate();
+
   return (
     <section className={styles.section}>
       <div className={styles.container}>
@@ -90,7 +95,16 @@ const CategorySection = () => {
 
               <p>{category.description}</p>
 
-              <button>Explore →</button>
+              <button
+                onClick={() =>
+                  navigate(
+                    `/latest-news?category=${category.title.toLowerCase()}`
+                  )
+                }
+              >
+                Explore →
+              </button>
+
             </div>
           ))}
         </div>
